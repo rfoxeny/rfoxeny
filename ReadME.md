@@ -16,4 +16,4 @@ Electrical, Electronics & Communication Engineer focused on **RF/Microwave Engin
 
 ## Teams & Affiliations
 
-- **[HUMA Technology Team](https://teamhuma.github.io/)** — **R&D & Simulation (AR-GE & Simülasyon)**, TEKNOFEST 2021 Swarm UAV Simulation Competition ([Team Reference PDF](https://teamhuma.github.io/img/HUMA.pdf) · [Repository Fork](https://github.com/rfoxeny/teamhuma.github.io))
+- **[HUMA Technology Team](https://teamhuma.github.io/)** — **R&D & Simulation**, TEKNOFEST 2021 Swarm UAV Simulation Competition ([Team Reference PDF](https://teamhuma.github.io/img/HUMA.pdf) · [Repository Fork](https://github.com/rfoxeny/teamhuma.github.io))
